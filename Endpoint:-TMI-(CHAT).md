@@ -1,4 +1,4 @@
-# TMI Endpoint
+# Endpoint - Twitch Messaging Interface (TMI)
 
 Status of follow relationships between [users][users] and [channels][channels].
 
