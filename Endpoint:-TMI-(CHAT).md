@@ -23,3 +23,12 @@ for(String user : chatter.getModerators()) {
 	System.out.println("Moderator " + user + " is currently present!");
 }
 ```
+
+### Return Object `Chatter`
+| Method| Type | Description |
+| ---- | ---- | --------------- |
+| chatter.getModerators() | `List<String>` | Gets the usernames of all present moderators |
+| chatter.getStaff() | `List<String>` | Gets the usernames of all present twitch staff |
+| chatter.getAdmins() | `List<String>` | Gets the usernames of all present twitch admins |
+| chatter.getGlobalMods() | `List<String>` | Gets the usernames of all present global moderators |
+| chatter.getViewers() | `List<String>` | Gets the usernames of all present viewers |
