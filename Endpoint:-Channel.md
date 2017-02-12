@@ -55,3 +55,106 @@ System.out.println("Channel " + channel.getDisplayName() + " registered at " + c
 | channel.getMature() | Boolean | Is the channel set to mature only? |
 | channel.getPartner() | Boolean | Is the channel twitch partner? |
 | channel.getUrl() | String | Gets the url to the channel |
+
+## `setChannelEventListener`
+Starts a listener for this channel, which will get all kind's of event's that can be handled using the EventSubscriber annotation.
+
+### Parameters
+None
+
+### Example
+```java
+// Channel Endpoint
+ChannelEndpoint channelEndpoint = twitchClient.getChannelEndpoint("channelName");
+
+// - Register Event Listener
+channelEndpoint.setChannelEventListener(new ChannelEvents(twitchClient, channelEndpoint.getChannel()));
+```
+
+And handle all event's you need to create a simple class:
+```java
+public class ChannelEvents {
+	/**
+	 * Holds the Twitch Client
+	 */
+	TwitchClient client;
+
+	/**
+	 * Holds the channel
+	 */
+	Channel channel;
+
+	public ChannelEvents(TwitchClient client, Channel channel) {
+		this.client = client;
+		this.channel = channel;
+	}
+
+	@EventSubscriber
+	public void onSubscription(SubscriptionEvent event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println("Recieved Event: " + event.getSubscription().toString());
+
+		}
+	}
+
+	@EventSubscriber
+	public void onCheer(CheerEvent event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println("Recieved Event: " + event.getCheer().toString());
+
+		}
+	}
+
+	@EventSubscriber
+	public void onUserBan(UserBan event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println("Recieved Event: " + event.toString());
+
+		}
+	}
+
+	@EventSubscriber
+	public void onUserTimeout(UserTimeout event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println("Recieved Event: " + event.toString());
+
+		}
+	}
+
+	@EventSubscriber
+	public void onUserFollow(FollowEvent event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println("Recieved Event: " + event.toString());
+		}
+	}
+
+	@EventSubscriber
+	public void onUserDonation(DonationEvent event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println("Recieved Event: " + event.toString());
+		}
+	}
+
+	@EventSubscriber
+	public void onMessage(MessageEvent event) {
+		// Filter Events for this Channel
+		if(event.getChannel().getId() == channel.getId()) {
+			// Actual Work
+			System.out.println(String.format("Recieved MessageEvent: %s - %s: %s %s", event.getChannel().getDisplayName(), event.getUser().getDisplayName(), event.getMessage()));
+		}
+	}
+}
+
+```
