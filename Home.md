@@ -1,15 +1,10 @@
-X is a java wrapper to access the [Twitch API V5](https://github.com/justintv/Twitch-API) and other related services.
+Twitch4J is a java wrapper to access the [Twitch API V5](https://github.com/justintv/Twitch-API) and other related services.
 
 Please feel free to report any issues or contribute code.
 
-## Basics
-
-
-#### User Example
-```java
-String test ="Hello World";
-```
-#### Channel Example
-```java
-String test ="Hello World";
-```
+## Table of Contents
+| Site | Description |
+| ---- | --------------- |
+| [Client Builder](../Client-Builder) | Helps you to setup the TwitchClient (this should always be the first step) |
+| [Endpoint: Channel](../Endpoint:-Channel) | Information about channel related methods (Followers/Subs/...) |
+| [Endpoint: TMI](../Endpoint:-TMI-(CHAT)) | Infomration about Methods of the Twitch Messaging Interface (TMI / CHAT) |
