@@ -1,6 +1,5 @@
 # Endpoint - Twitch Messaging Interface (TMI)
-
-Status of follow relationships between [users][users] and [channels][channels].
+The Twitch IRC Server handles the chat on-stream. This Endpoint provides data from the irc server.
 
 | Method | Description |
 | ---- | --------------- |
