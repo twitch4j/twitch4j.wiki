@@ -14,7 +14,7 @@ Get information about the channel's current chatters. (Admins, Global Mods, Staf
 | ---- | ---- | ---- | --------------- |
 | channelName | **required** | String | Twitch Channelname (as in twitch.tv/channel) |
 
-### Example Request
+### Example
 
 ```java
 TMIEndpoint tmiEndpoint = twitchClient.getTMIEndpoint();
