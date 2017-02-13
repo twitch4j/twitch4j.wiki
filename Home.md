@@ -5,6 +5,7 @@ Please feel free to report any issues or contribute code.
 ## Table of Contents
 | Site | Description |
 | ------ | ------------- |
+| [Contributing](./Contributing) | Information, how you can contribute to this repository. |
 | [Client Builder](./Client-Builder) | Helps you to setup the TwitchClient (this should always be the first step) |
 | [Endpoint: Channel](./Endpoint:-Channel) | Information about channel related methods (Followers/Subs/...) |
 | [Endpoint: TMI](./Endpoint:-TMI-(CHAT)) | Infomration about Methods of the Twitch Messaging Interface (TMI / CHAT) |
