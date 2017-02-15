@@ -12,12 +12,10 @@ twitchClient.getCommandHandler().registerCommand(About.class);
 | Permission | Description |
 | ------ | ------------- |
 | CommandPermission.EVERYONE | Everyone |
-| CommandPermission.PRIME | Twitch Prime Users |
-| CommandPermission.TURBO | Twitch Turbo Users |
+| CommandPermission.PRIME_TURBO | Twitch Prime/Turbo Users |
 | CommandPermission.SUBSCRIBER | Subscribers |
 | CommandPermission.MODERATOR | Moderator |
 | CommandPermission.BROADCASTER | Broadcaster |
-
 
 # Define a Command
 ## Example `about`
