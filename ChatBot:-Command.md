@@ -2,7 +2,7 @@
 The command's are generally registered, directly after building the twitchClient.
 Futhermore they are registered **globally** and can be used in any connected channel.
 
-````java
+```java
 // - Commands
 twitchClient.getCommandHandler().registerCommand(About.class);
 ```
