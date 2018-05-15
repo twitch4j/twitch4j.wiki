@@ -68,7 +68,7 @@ None
 ChannelEndpoint channelEndpoint = twitchClient.getChannelEndpoint("channelName");
 
 // - Register Event Listener
-channelEndpoint.setChannelEventListener(new ChannelEvents(twitchClient, channelEndpoint.getChannel()));
+channelEndpoint..registerEventListener();
 ```
 
 And handle all event's you need to create a simple class:
