@@ -3,6 +3,6 @@
 ## Changes
 
 - add interfaces for each module
-- the builder should expose the interfaces instead of the actual classes
+- the get methods on the builder should return the new interfaces
 - remove the ClientPoolBuilder and merge everything into the main builder
 - ...
