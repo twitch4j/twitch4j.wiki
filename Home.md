@@ -1,1 +1,1 @@
-Plase check out our official documentation at https://twitch4j.gitlab.io/twitch4j/getting-started/installation/
+Plase check out our official documentation at https://twitch4j.github.io/docs/getting-started/installation/
